@@ -22,7 +22,7 @@ The pipeline takes `py4dgeo` spatiotemporal analysis objects as input (Höfle et
 
 ### Step 1 — `combine_subsets.py`
 
-Reads all py4dgeo `SpatiotemporalAnalysis` archives (`.zip`) from an input directory. For each detected change object it computes a comprehensive set of temporal features (sign, area-under-curve, peak change, slope, acceleration — for both the seed corepoint time series and the spatially integrated volume time series) as well as spatial features (area, location, duration). All objects across subsets are concatenated into a single `df_objects.pkl` DataFrame. The raw distance arrays, corepoints, and timestamps of each subset are also exported as NumPy arrays for downstream use.
+Reads all py4dgeo `SpatiotemporalAnalysis` archives (`.zip`) from an input directory (cf. [py4dgeo example](https://nbviewer.org/github/3dgeo-heidelberg/py4dgeo/blob/24fe2b105c1f05bc30dab02b16960ba09c3b0f0b/demo/4dobc-change_analysis.ipynb) for how to obtain these). For each detected change object it computes a comprehensive set of temporal features (sign, area-under-curve, peak change, slope, acceleration — for both the seed corepoint time series and the spatially integrated volume time series) as well as spatial features (area, location, duration). All objects across subsets are concatenated into a single `df_objects.pkl` DataFrame. The raw distance arrays, corepoints, and timestamps of each subset are also exported as NumPy arrays for downstream use.
 
 ### Step 2 — `grouping.py`
 
