@@ -155,7 +155,7 @@ The `selected_deposition_clusters` and `selected_erosion_clusters` lists and the
 
 | File | Description |
 |---|---|
-| `*.zip` (py4dgeo archives) | One archive per spatial subset, produced by py4dgeo's `SpatiotemporalAnalysis` |
+| `*.zip` (py4dgeo archives) | One archive per temporal subset, produced by py4dgeo's `SpatiotemporalAnalysis` |
 | `df_environment.pkl` | Hourly environmental driver DataFrame indexed by datetime to time stamps of PLS acquisitions, with columns: `DD` (wind direction, °), `FH` (wind speed, tenths of m/s), `WH` (water level, cm), `h_1_3_td` (significant wave height, cm), `t_h_1_3` (peak wave period, s) |
 
 ---
