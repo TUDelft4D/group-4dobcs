@@ -93,7 +93,7 @@ python combine_subsets.py \
 python grouping.py \
     --input_dir /path/to/output_dir/ \
     --output_dir /path/to/som_runs/ \
-    --rsize 250 \
+    --rsize 273 \
     --ts_feature volume_ts_resampled \
     --features seed_sign ts_feature area duration seed_maxAbsChange seed_maxSlope seed_minSlope seedLocY end_volume \
     --rows 8 \
@@ -116,8 +116,8 @@ python grouping.py \
 | `--sigma` | SOM neighbourhood radius |
 | `--topology` | SOM topology: `rectangular` or `hexagonal` |
 | `--mda` | `1` to use Maximum Dissimilarity Analysis ordering, `0` for random ordering |
-| `--deposition_cluster_threshold` | hierarchical clustering threshold for the deposition 4D-OBCs |
-| `--erosion_cluster_threshold` |  hierarchical clustering threshold for the erosion 4D-OBCs |
+| `--deposition_cluster_threshold` | Hierarchical clustering threshold for the deposition 4D-OBCs |
+| `--erosion_cluster_threshold` |  Hierarchical clustering threshold for the erosion 4D-OBCs |
 
 **Output files written to `<output_dir>/<timestamp>/`:**
 
