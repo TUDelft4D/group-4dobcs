@@ -32,8 +32,9 @@ Usage:
         --rows 8 --cols 8 \\
         --sigma 4 \\
         --topology hexagonal \\
-        --mda 1
-
+        --mda 1\\
+        --deposition_cluster_threshold 0.3\\
+        --erosion_cluster_threshold 0.26\\
 author: d.c.hulskemper@tudelft.nl
 """
 
@@ -93,6 +94,9 @@ parser.add_argument('--cols',      help='Number of SOM columns.', nargs='?', typ
 parser.add_argument('--sigma',     help='SOM neighbourhood radius (sigma).', nargs='?', type=int)
 parser.add_argument('--topology',  help='SOM topology (rectangular or hexagonal).', nargs='?', type=str)
 parser.add_argument('--mda',       help='Use Maximum Dissimilarity Analysis (MDA) to order training samples (1 = yes).', nargs='?', type=int)
+parser.add_argument('--deposition_cluster_threshold',       help='hierarchical clustering threshold for the deposition 4D-OBCs', nargs='?', type=float)
+parser.add_argument('--erosion_cluster_threshold',       help='hierarchical clustering threshold for the erosion 4D-OBCs', nargs='?', type=float)
+
 args = parser.parse_args()
 
 
@@ -902,8 +906,8 @@ def cluster_som(mean_features_arr, distance_threshold):
 
 
 # --- Apply clustering at coarse thresholds and visualise ---
-big_erosion_t = 0.26
-big_deposition_t = 0.3
+big_erosion_t = args.erosion_cluster_threshold
+big_deposition_t = args.deposition_cluster_threshold
 
 erosion_som_big_cluster_labels      = cluster_som(mean_som_features_erosion_arr,    big_erosion_t)
 deposition_som_big_cluster_labels   = cluster_som(mean_som_features_deposition_arr, big_deposition_t)
