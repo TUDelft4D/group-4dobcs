@@ -1,4 +1,4 @@
-# 4D-OBC SOM Clustering
+# 4D-OBC SOM grouping
 
 Code for the grouping of 4D Objects-by-Change (4D-OBCs) detected in permanent terrestrial laser scanning (PLS) time series using Self-Organizing Maps (SOMs) and hierarchical agglomerative clustering. 
 
