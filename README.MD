@@ -2,7 +2,7 @@
 
 Code for the grouping of 4D Objects-by-Change (4D-OBCs, Anders et al., 2021) detected in permanent terrestrial laser scanning (PLS) time series using Self-Organizing Maps (SOMs) and hierarchical agglomerative clustering. 
 
-The pipeline takes `py4dgeo` spatiotemporal analysis objects as input (py4dgeo contributors, 2022; [https://github.com/3dgeo-heidelberg/py4dgeo](https://github.com/3dgeo-heidelberg/py4dgeo)), extracts a set of temporal and spatial features per change object, trains separate SOMs for erosion and deposition, clusters the SOM nodes, and produces figures linking cluster activity to environmental drivers (given a pandas DataFrame of environmental drivers).
+The pipeline takes `py4dgeo` spatiotemporal analysis objects as input (Höfle et al., 2026; [https://github.com/3dgeo-heidelberg/py4dgeo](https://github.com/3dgeo-heidelberg/py4dgeo)), extracts a set of temporal and spatial features per change object, trains separate SOMs for erosion and deposition, clusters the SOM nodes, and produces figures linking cluster activity to environmental drivers (given a pandas DataFrame of environmental drivers).
 
 ---
 
@@ -177,14 +177,13 @@ Hulskemper, Daan Cornelis, José A. Á. Antolínez, Roderik Lindenbergh, and Kat
 
 And:
 
-Development Core Team py4dgeo contributors. Py4dgeo: Library for Change Analysis in 4D Point Clouds. V. 0.6.0. Released 2022. https://github.com/3dgeo-heidelberg/py4dgeo.
-
+Höfle, B., Kempf, D., Anders, K., Tabernig, R., Isensee, T., Huang, X., & Weiser, H. (2026). py4dgeo: library for change analysis in 4D point clouds. (Version 1.1.0) [Computer software]. https://github.com/3dgeo-heidelberg/py4dgeo
 
 ## References
 
 Anders, Katharina, Lukas Winiwarter, Hubert Mara, Roderik Lindenbergh, Sander E. Vos, and Bernhard Höfle. “Fully Automatic Spatiotemporal Segmentation of 3D LiDAR Time Series for the Extraction of Natural Surface Changes.” ISPRS Journal of Photogrammetry and Remote Sensing 173 (March 2021): 297–308. https://doi.org/10.1016/j.isprsjprs.2021.01.015.
 
-py4dgeo contributors. Py4dgeo: Library for Change Analysis in 4D Point Clouds. V. 0.6.0. Released 2022. https://github.com/3dgeo-heidelberg/py4dgeo.
+Höfle, B., Kempf, D., Anders, K., Tabernig, R., Isensee, T., Huang, X., & Weiser, H. (2026). py4dgeo: library for change analysis in 4D point clouds. (Version 1.1.0) [Computer software]. https://github.com/3dgeo-heidelberg/py4dgeo
 
 Ulm, Maximilian, Melanie Elias, Anette Eltner, Eliisa Lotsari, and Katharina Anders. Automated Change Detection in Photogrammetric 4D Point Clouds – Transferability and Extension of 4D Objects-by-Change for Monitoring Riverbank Dynamics Using Low-Cost Cameras. 2025.
 
