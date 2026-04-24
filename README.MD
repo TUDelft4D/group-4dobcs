@@ -1,8 +1,8 @@
 # 4D-OBC SOM grouping
 
-Code for the grouping of 4D Objects-by-Change (4D-OBCs) detected in permanent terrestrial laser scanning (PLS) time series using Self-Organizing Maps (SOMs) and hierarchical agglomerative clustering. 
+Code for the grouping of 4D Objects-by-Change (4D-OBCs, Anders et al., 2021) detected in permanent terrestrial laser scanning (PLS) time series using Self-Organizing Maps (SOMs) and hierarchical agglomerative clustering. 
 
-The pipeline takes `py4dgeo` spatiotemporal analysis objects as input, extracts a set of temporal and spatial features per change object, trains separate SOMs for erosion and deposition, clusters the SOM nodes, and produces figures linking cluster activity to environmental drivers (given a pandas DataFrame of environmental drivers).
+The pipeline takes `py4dgeo` spatiotemporal analysis objects as input (py4dgeo contributors, 2022; [https://github.com/3dgeo-heidelberg/py4dgeo](https://github.com/3dgeo-heidelberg/py4dgeo)), extracts a set of temporal and spatial features per change object, trains separate SOMs for erosion and deposition, clusters the SOM nodes, and produces figures linking cluster activity to environmental drivers (given a pandas DataFrame of environmental drivers).
 
 ---
 
@@ -166,6 +166,27 @@ The `selected_deposition_clusters` and `selected_erosion_clusters` lists and the
 - **MDA caching**: computing the Maximum Dissimilarity Analysis ranking is expensive (O(n²)). The ranked index arrays are cached as `.npy` files in the run directory and reloaded automatically on subsequent calls to `grouping.py` with the same run directory.
 - **IoU caching**: the pairwise spatial and temporal IoU matrices are similarly cached as `.pkl` files in the working directory and reloaded on subsequent runs.
 - **Memory**: distance arrays are stored as `float16` to reduce memory use. For large datasets this may introduce minor numerical differences relative to `float32` computations.
+
+---
+
+## Citation
+
+If you use this code, please cite:
+
+Hulskemper, Daan Cornelis, José A. Á. Antolínez, Roderik Lindenbergh, and Katharina Anders. “Coastal Process Understanding through Automated Identification of Recurring Surface Dynamics in Permanent Laser Scanning Data of a Sandy Beach.” Preprint, Cross-cutting themes: Digital Landscapes: Insights into geomorphological processes from high-resolution topography and quantitative interrogation of topographic data, November 6, 2025. https://doi.org/10.5194/egusphere-2025-4964.
+
+And:
+
+Development Core Team py4dgeo contributors. Py4dgeo: Library for Change Analysis in 4D Point Clouds. V. 0.6.0. Released 2022. https://github.com/3dgeo-heidelberg/py4dgeo.
+
+
+## References
+
+Anders, Katharina, Lukas Winiwarter, Hubert Mara, Roderik Lindenbergh, Sander E. Vos, and Bernhard Höfle. “Fully Automatic Spatiotemporal Segmentation of 3D LiDAR Time Series for the Extraction of Natural Surface Changes.” ISPRS Journal of Photogrammetry and Remote Sensing 173 (March 2021): 297–308. https://doi.org/10.1016/j.isprsjprs.2021.01.015.
+
+py4dgeo contributors. Py4dgeo: Library for Change Analysis in 4D Point Clouds. V. 0.6.0. Released 2022. https://github.com/3dgeo-heidelberg/py4dgeo.
+
+Ulm, Maximilian, Melanie Elias, Anette Eltner, Eliisa Lotsari, and Katharina Anders. Automated Change Detection in Photogrammetric 4D Point Clouds – Transferability and Extension of 4D Objects-by-Change for Monitoring Riverbank Dynamics Using Low-Cost Cameras. 2025.
 
 ---
 
