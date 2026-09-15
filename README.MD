@@ -173,7 +173,7 @@ The `selected_deposition_clusters` and `selected_erosion_clusters` lists and the
 
 If you use this code, please cite:
 
-Hulskemper, Daan Cornelis, José A. Á. Antolínez, Roderik Lindenbergh, and Katharina Anders. “Coastal Process Understanding through Automated Identification of Recurring Surface Dynamics in Permanent Laser Scanning Data of a Sandy Beach.” Preprint, Cross-cutting themes: Digital Landscapes: Insights into geomorphological processes from high-resolution topography and quantitative interrogation of topographic data, November 6, 2025. https://doi.org/10.5194/egusphere-2025-4964.
+Hulskemper, D., Antolínez, J. A. Á., Lindenbergh, R., and Anders, K.: Coastal process understanding through automated identification of recurring surface dynamics in permanent laser scanning data of a sandy beach, Earth Surf. Dynam., 14, 329–359, https://doi.org/10.5194/esurf-14-329-2026, 2026. 
 
 And:
 
